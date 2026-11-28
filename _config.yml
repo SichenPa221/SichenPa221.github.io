@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "SU SICHEN"
 title_separator          : "-"
 name                     : &name "SU Sichen"
-description              : &description "Master Student at CentralSupélec Paris-Saclay University"
+description              : &description "PhD student in robotics at the Centre for Robotics, Mines Paris – PSL"
 url                      : https://sichenpa221.github.io/ # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "SichenPa221/SichenPa221.github.io"
@@ -82,9 +82,9 @@ analytics:
 author:
   name             : "SU Sichen"
   avatar           : "Image4-min.png"
-  bio              : "Master Student Major in Robot, Computer Vision, AI "
+  bio              : "PhD student, Centre for Robotics, Mines Paris – PSL. Human–robot collaboration, hand–object interaction, robot learning."
   location         : "Paris, France"
-  employer         :
+  employer         : "Mines Paris – PSL"
   pubmed           :
   googlescholar    :
   email            :

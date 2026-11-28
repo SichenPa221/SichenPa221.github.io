@@ -7,12 +7,20 @@ redirect_from:
   - /about/
   - /about.html
 ---
-I am currently pursuing a Master's degree at <strong>CentraleSupélec-Paris-Saclay University</strong>. This year, I enrolled in the [ATSI master's program](https://www.master-atsi.universite-paris-saclay.fr)(Control, Signal and Image Processing), a collaborative effort between <strong>ENS Paris-Saclay</strong>, <strong>IOGS ParisTech</strong>, and <strong>CentraleSupélec</strong>. The curriculum is focused on advanced subjects including robot control, image processing, computer vision, and artificial intelligence.
+I am a PhD student at the <strong>Centre for Robotics, Mines Paris – PSL</strong>. My research is about <strong>human–robot collaboration in skilled manual work</strong>: understanding how people coordinate their two hands with tools and objects, from egocentric video and motion capture, and turning that understanding into skills a robot can learn and share with a human partner. My current case studies are craft tasks such as jewellery polishing and glass blowing.
 
-Previously, I obtained my engineering degree from <strong>Arts Et Métiers ParisTech</strong>, one of the leading engineering schools in France, specializing in <strong>robotics and artificial intelligence</strong>. This summer, I did my internship at L'Oréal Innovation and Research, where I used a visual servo solution to control a robot to apply makeup to human faces, and an RL solution to improve the robot's performance. 
-
-I'm now looking for <strong>a Ph.D. opportunity in Robotics</strong>, I'm interested in improving the agility and dexterity of robots through the integration of optimal control and reinforcement learning. This involves designing algorithms for efficient control and optimization and exploring their theoretical foundations and real-world applications. I'm also interested in robot perception and robot-human interaction, which can make robots more integrated into human society. My goal is to advance the field of robotics and find new solutions to its challenges.
-
-For more info
+Research interests
 ------
-More info about me can be found in the [github](https://github.com/SichenPa221).
+- **Egocentric hand–object interaction**: reconstructing 3D hand and object motion from first-person video, including when the hands are occluded, with hand and object motion that stay geometrically consistent.
+- **Collaborative bimanual skills**: what structure in human two-handed work can be transferred to a robot, e.g. which parts of a motion serve the task and which respond to the partner.
+- **Robot learning and control for collaboration**: learning from human demonstrations, and hybrid force/position control for physical interaction with a human partner.
+
+Background
+------
+Before my PhD, I studied in the [ATSI master's programme](https://www.master-atsi.universite-paris-saclay.fr) (Control, Signal and Image Processing) of Université Paris-Saclay, run jointly by <strong>CentraleSupélec</strong>, <strong>ENS Paris-Saclay</strong> and <strong>IOGS</strong>, and obtained my engineering degree from <strong>Arts et Métiers ParisTech</strong>, specialising in robotics and artificial intelligence. During an internship at L'Oréal Research & Innovation, I used visual servoing to control a robot applying make-up to human faces, and reinforcement learning to improve its performance.
+
+Writing
+------
+I occasionally write about research and robotics on the [blog](/year-archive/). A recent post: [From "Making It Work" to "Asking Why It Fails"](/posts/2026/11/from-making-it-work-to-asking-why/), with an [interactive explainer of force control in one dimension](/explain/force-control-1d/).
+
+More about my code on [GitHub](https://github.com/SichenPa221).
